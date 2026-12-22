@@ -108,11 +108,11 @@
     claro: { '--hr-acento': '#fbbf24', '--hr-acento-bg': 'rgba(251,191,36,.10)' }
   },
 
-  // Enviadas pelo cliente: símbolo do Governo de Brasília (barra lateral) e Congresso Nacional (herói).
+  // Enviadas pelo cliente: símbolo do Governo de Brasília (barra lateral), Congresso Nacional (herói) e 4 fotos de família (mural).
   imagens: {
     perfil: 'img/logo-brasilia.jpg', perfilTipo: 'logo',
     banner: 'img/banner-lateral.jpg', veuBanner: 0.12,
     fundoCabecalho: 'img/heroi-brasilia.jpg', veuCabecalho: 0.76,
-    mural: []
+    mural: ['img/familia-1.jpg', 'img/familia-2.jpg', 'img/familia-3.jpg', 'img/familia-4.jpg']
   }
 };
