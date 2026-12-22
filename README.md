@@ -18,7 +18,7 @@ Central de estudos para a prova objetiva do concurso da Secretaria de Educação
 
 - **Herói:** Congresso Nacional.
 - **Barra lateral:** símbolo do Governo de Brasília sobre fundo verde.
-- **Mural:** vazio (nenhuma foto enviada).
+- **Mural Minha Força & Inspiração:** não há fotos neste repositório. Cada pessoa adiciona as suas em **Editar fotos** (ou por um backup); elas ficam só no navegador.
 
 ## Testes
 
