@@ -1,0 +1,1133 @@
+{
+ "portugues_basico": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Compreensão e interpretação de textos de gêneros variados."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Reconhecimento de tipos e gêneros textuais."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Domínio da ortografia oficial."
+  },
+  {
+   "num": "3.1",
+   "nivel": 2,
+   "texto": "Acentuação gráfica e emprego do hífen."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Domínio dos mecanismos de coesão e coerência textual."
+  },
+  {
+   "num": "4.1",
+   "nivel": 2,
+   "texto": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual."
+  },
+  {
+   "num": "4.2",
+   "nivel": 2,
+   "texto": "Emprego de tempos e modos verbais."
+  },
+  {
+   "num": "4.3",
+   "nivel": 2,
+   "texto": "Coerência e progressão textual."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Domínio da estrutura morfossintática do período."
+  },
+  {
+   "num": "5.1",
+   "nivel": 2,
+   "texto": "Emprego das classes de palavras."
+  },
+  {
+   "num": "5.2",
+   "nivel": 2,
+   "texto": "Relações de coordenação entre orações e entre termos da oração."
+  },
+  {
+   "num": "5.3",
+   "nivel": 2,
+   "texto": "Relações de subordinação entre orações e entre termos da oração."
+  },
+  {
+   "num": "5.4",
+   "nivel": 2,
+   "texto": "Emprego dos sinais de pontuação."
+  },
+  {
+   "num": "5.5",
+   "nivel": 2,
+   "texto": "Concordância verbal e nominal."
+  },
+  {
+   "num": "5.6",
+   "nivel": 2,
+   "texto": "Regência verbal e nominal."
+  },
+  {
+   "num": "5.7",
+   "nivel": 2,
+   "texto": "Emprego do sinal indicativo de crase."
+  },
+  {
+   "num": "5.8",
+   "nivel": 2,
+   "texto": "Colocação dos pronomes átonos."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Reescrita de frases e parágrafos do texto."
+  },
+  {
+   "num": "6.1",
+   "nivel": 2,
+   "texto": "Significação das palavras."
+  },
+  {
+   "num": "6.2",
+   "nivel": 2,
+   "texto": "Substituição de palavras ou de trechos de texto."
+  },
+  {
+   "num": "6.3",
+   "nivel": 2,
+   "texto": "Reorganização da estrutura de orações e de períodos do texto."
+  },
+  {
+   "num": "6.4",
+   "nivel": 2,
+   "texto": "Reescrita de textos de diferentes gêneros e níveis de formalidade."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Figuras de linguagem: reconhecimento e efeitos de sentido no texto."
+  }
+ ],
+ "df_legislacao": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE), instituída pela Lei Complementar Federal nº 94/1998 e suas alterações; e regulamentada pelo Decreto Federal nº 7.469/2011 e suas alterações."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "II Plano Distrital de Políticas para Mulheres, aprovado pelo Decreto Distrital nº 42.590/2021: eixos, objetivos, metas e ações."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Lei Orgânica do Distrito Federal e suas alterações (Título I; Título II, Capítulo V, Seção I, e Capítulo VI; Título VI, Capítulo IV, Seção I)."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Lei Complementar Distrital nº 840/2011 e suas alterações (Títulos I, V, VI e VII)."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Lei Federal nº 11.340/2006 e suas alterações (Lei Maria da Penha)."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Decreto Distrital nº 44.918/2023 (Valorização das mulheres e combate ao machismo na Rede Pública de Ensino do Distrito Federal)."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Noções básicas de primeiros socorros no ambiente escolar."
+  },
+  {
+   "num": "7.1",
+   "nivel": 2,
+   "texto": "Segurança do local, proteção do socorrista e prevenção de acidentes."
+  },
+  {
+   "num": "7.2",
+   "nivel": 2,
+   "texto": "Reconhecimento de situações de urgência e emergência e acionamento do socorro especializado."
+  },
+  {
+   "num": "7.3",
+   "nivel": 2,
+   "texto": "Cuidados iniciais em casos de engasgo, sangramento, fratura, queimadura, desmaio, convulsão e intoxicação."
+  },
+  {
+   "num": "7.4",
+   "nivel": 2,
+   "texto": "Reconhecimento de parada cardiorrespiratória e noções de ressuscitação cardiopulmonar."
+  },
+  {
+   "num": "7.5",
+   "nivel": 2,
+   "texto": "Particularidades do atendimento a lactentes, crianças, adolescentes e adultos no ambiente escolar."
+  },
+  {
+   "num": "8",
+   "nivel": 1,
+   "texto": "Noções de utilização do Sistema Eletrônico de Informações (SEI), versão 4.0 (Manual SEI-USAR 4.0, da Secretaria de Estado de Economia do Distrito Federal)."
+  }
+ ],
+ "normas_carreira": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Lei Distrital nº 5.105/2013 e suas alterações (Capítulos I, II e III)."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Resolução CEDF nº 2/2023 e suas alterações (Títulos IV, V e VIII)."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Diretrizes Curriculares Nacionais Gerais para a Educação Básica (Resolução CNE/CEB nº 4/2010)."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB nº 5/2009)."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Diretrizes Curriculares Nacionais para o Ensino Fundamental de nove anos (Resolução CNE/CEB nº 7/2010)."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Diretrizes Curriculares Nacionais para o Ensino Médio (Resolução CNE/CEB nº 2/2024 e suas alterações)."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Diretrizes Operacionais Nacionais para a Educação de Jovens e Adultos (Resolução CNE/CEB nº 3/2025, alterada pela Resolução CNE/CEB nº 6/2025, e demais alterações)."
+  }
+ ],
+ "educacao_especial": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Fundamentos da educação inclusiva"
+  },
+  {
+   "num": "1.1",
+   "nivel": 2,
+   "texto": "Trajetória histórica da educação especial: exclusão, segregação, integração e inclusão."
+  },
+  {
+   "num": "1.2",
+   "nivel": 2,
+   "texto": "Educação inclusiva como direito humano e responsabilidade institucional."
+  },
+  {
+   "num": "1.3",
+   "nivel": 2,
+   "texto": "Educação especial como modalidade transversal aos níveis, às etapas e às modalidades de educação e ensino."
+  },
+  {
+   "num": "1.4",
+   "nivel": 2,
+   "texto": "Igualdade de oportunidades, equidade e respeito às diferenças."
+  },
+  {
+   "num": "1.5",
+   "nivel": 2,
+   "texto": "Acesso, permanência, participação e aprendizagem dos estudantes."
+  },
+  {
+   "num": "1.6",
+   "nivel": 2,
+   "texto": "Contribuição da Declaração de Salamanca para a consolidação dos princípios da educação inclusiva e da escolarização com respeito às necessidades educacionais individuais."
+  },
+  {
+   "num": "1.7",
+   "nivel": 2,
+   "texto": "Capacitismo, discriminação e práticas de exclusão no ambiente educacional."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Público da educação especial e necessidades de apoio"
+  },
+  {
+   "num": "2.1",
+   "nivel": 2,
+   "texto": "Estudantes com deficiência, com transtorno do espectro autista e com altas habilidades ou superdotação."
+  },
+  {
+   "num": "2.2",
+   "nivel": 2,
+   "texto": "Noções sobre deficiência física, intelectual, visual, auditiva, surdocegueira e deficiência múltipla: diversidade de características, identificação de barreiras e necessidades de acessibilidade no contexto escolar."
+  },
+  {
+   "num": "2.3",
+   "nivel": 2,
+   "texto": "Transtorno do espectro autista: diversidade de características e necessidades de apoio à comunicação, à interação, à participação e à aprendizagem."
+  },
+  {
+   "num": "2.4",
+   "nivel": 2,
+   "texto": "Altas habilidades ou superdotação: reconhecimento de potencialidades, diversidade de manifestações e necessidades educacionais."
+  },
+  {
+   "num": "2.5",
+   "nivel": 2,
+   "texto": "Noções de dupla excepcionalidade."
+  },
+  {
+   "num": "2.6",
+   "nivel": 2,
+   "texto": "Distinções entre deficiência, dificuldades de aprendizagem, transtornos funcionais específicos e transtorno do déficit de atenção com hiperatividade."
+  },
+  {
+   "num": "2.7",
+   "nivel": 2,
+   "texto": "Observação de necessidades educacionais, acolhimento e encaminhamento aos profissionais e serviços responsáveis, respeitadas as atribuições de cada profissional."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Acessibilidade e eliminação de barreiras"
+  },
+  {
+   "num": "3.1",
+   "nivel": 2,
+   "texto": "Barreiras arquitetônicas, urbanísticas, nos transportes, nas comunicações e na informação, atitudinais e tecnológicas e suas repercussões na vida escolar."
+  },
+  {
+   "num": "3.2",
+   "nivel": 2,
+   "texto": "Acessibilidade dos espaços, dos serviços, dos materiais e das atividades escolares."
+  },
+  {
+   "num": "3.3",
+   "nivel": 2,
+   "texto": "Desenho universal, adaptações razoáveis e noções de desenho universal para a aprendizagem."
+  },
+  {
+   "num": "3.4",
+   "nivel": 2,
+   "texto": "Tecnologia assistiva: conceitos, finalidades e exemplos de utilização no ambiente educacional."
+  },
+  {
+   "num": "3.5",
+   "nivel": 2,
+   "texto": "Noções sobre recursos de comunicação aumentativa e alternativa, Língua Brasileira de Sinais, Sistema Braille, audiodescrição e materiais em formatos acessíveis."
+  },
+  {
+   "num": "3.6",
+   "nivel": 2,
+   "texto": "Acolhimento, comunicação acessível e atendimento respeitoso aos estudantes e às famílias."
+  },
+  {
+   "num": "3.7",
+   "nivel": 2,
+   "texto": "Autonomia, participação e respeito às escolhas e às formas de expressão dos estudantes."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Atendimento educacional especializado e planejamento individualizado"
+  },
+  {
+   "num": "4.1",
+   "nivel": 2,
+   "texto": "Atendimento Educacional Especializado (AEE): finalidade, público, organização e articulação com a escolarização."
+  },
+  {
+   "num": "4.2",
+   "nivel": 2,
+   "texto": "Caráter complementar ou suplementar do AEE."
+  },
+  {
+   "num": "4.3",
+   "nivel": 2,
+   "texto": "Salas de recursos e outros espaços de atendimento: funções e articulação com a unidade escolar."
+  },
+  {
+   "num": "4.4",
+   "nivel": 2,
+   "texto": "Estudo de caso: finalidade educacional, identificação de barreiras, potencialidades e necessidades de apoio."
+  },
+  {
+   "num": "4.5",
+   "nivel": 2,
+   "texto": "Plano de Atendimento Educacional Especializado (PAEE) e Plano Educacional Individualizado (PEI): finalidades, distinções, articulação, acompanhamento e atualização."
+  },
+  {
+   "num": "4.6",
+   "nivel": 2,
+   "texto": "Noções de acessibilidade curricular, adequações e adaptações pedagógicas e avaliativas."
+  },
+  {
+   "num": "4.7",
+   "nivel": 2,
+   "texto": "Participação do estudante e da família no planejamento e no acompanhamento dos apoios."
+  },
+  {
+   "num": "4.8",
+   "nivel": 2,
+   "texto": "Garantia de matrícula, escolarização e atendimento educacional especializado e regras relativas à exigência de diagnóstico e de documentação de saúde."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Responsabilidades institucionais e trabalho colaborativo"
+  },
+  {
+   "num": "5.1",
+   "nivel": 2,
+   "texto": "Responsabilidades da gestão escolar, dos professores, dos profissionais do AEE e dos demais servidores na promoção da inclusão."
+  },
+  {
+   "num": "5.2",
+   "nivel": 2,
+   "texto": "Profissional de apoio escolar: funções e limites de atuação. Oferta de tradutor e intérprete de Libras e de guia-intérprete conforme as necessidades de acessibilidade dos estudantes."
+  },
+  {
+   "num": "5.3",
+   "nivel": 2,
+   "texto": "Distinção entre atribuições docentes, apoio escolar e atendimento clínico ou terapêutico."
+  },
+  {
+   "num": "5.4",
+   "nivel": 2,
+   "texto": "Colaboração entre equipes pedagógicas, administrativas e de apoio."
+  },
+  {
+   "num": "5.5",
+   "nivel": 2,
+   "texto": "Articulação entre educação, saúde, assistência social e rede de proteção."
+  },
+  {
+   "num": "5.6",
+   "nivel": 2,
+   "texto": "Comunicação com as famílias, registro de informações e encaminhamento de demandas."
+  },
+  {
+   "num": "5.7",
+   "nivel": 2,
+   "texto": "Privacidade, sigilo e proteção das informações pessoais dos estudantes."
+  },
+  {
+   "num": "5.8",
+   "nivel": 2,
+   "texto": "Prevenção e enfrentamento da discriminação, do capacitismo, da violência e da intimidação sistemática (bullying) contra estudantes que integram o público da educação especial."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Inclusão nas etapas e modalidades da educação básica"
+  },
+  {
+   "num": "6.1",
+   "nivel": 2,
+   "texto": "Acolhimento e apoio à participação dos estudantes nas diferentes etapas e modalidades."
+  },
+  {
+   "num": "6.2",
+   "nivel": 2,
+   "texto": "Noções sobre atenção e educação precoce."
+  },
+  {
+   "num": "6.3",
+   "nivel": 2,
+   "texto": "Continuidade dos apoios nas transições entre etapas, turmas e unidades escolares."
+  },
+  {
+   "num": "6.4",
+   "nivel": 2,
+   "texto": "Educação de jovens e adultos na perspectiva inclusiva: aprendizagem ao longo da vida, autonomia, participação social e acesso ao mundo do trabalho."
+  },
+  {
+   "num": "6.5",
+   "nivel": 2,
+   "texto": "Educação bilíngue de surdos: reconhecimento das especificidades linguísticas e culturais."
+  },
+  {
+   "num": "6.6",
+   "nivel": 2,
+   "texto": "Organização da educação especial no sistema de ensino do Distrito Federal: matrícula, permanência, serviços, apoios e articulação entre os atendimentos."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Legislações, normas e documentos de referência"
+  },
+  {
+   "num": "7.1",
+   "nivel": 2,
+   "texto": "Declaração de Salamanca, de 1994 (princípios da educação inclusiva e da escolarização com respeito às necessidades individuais)."
+  },
+  {
+   "num": "7.2",
+   "nivel": 2,
+   "texto": "Lei Federal nº 13.146/2015 e suas alterações (Lei Brasileira de Inclusão da Pessoa com Deficiência)."
+  },
+  {
+   "num": "7.3",
+   "nivel": 2,
+   "texto": "Decreto Federal nº 12.686/2025, com as alterações do Decreto Federal nº 12.773/2025 (Política Nacional de Educação Especial Inclusiva-PNEEI)."
+  },
+  {
+   "num": "7.4",
+   "nivel": 2,
+   "texto": "Portaria MEC nº 421/2026 e suas alterações (Política Nacional de Educação Especial Inclusiva e Rede Nacional de Educação Especial Inclusiva)."
+  },
+  {
+   "num": "7.5",
+   "nivel": 2,
+   "texto": "Resolução CNE/CEB nº 4/2009 (Diretrizes Operacionais para o Atendimento Educacional Especializado na Educação Básica, modalidade Educação Especial)."
+  },
+  {
+   "num": "7.6",
+   "nivel": 2,
+   "texto": "Resolução CEDF nº 3/2023 (Educação Especial no sistema de ensino do Distrito Federal)."
+  },
+  {
+   "num": "7.7",
+   "nivel": 2,
+   "texto": "Currículo em Movimento da Educação Básica (caderno Educação Especial, SEEDF, 2014)."
+  },
+  {
+   "num": "7.8",
+   "nivel": 2,
+   "texto": "Orientações pedagógicas da Educação Especial (2010)."
+  },
+  {
+   "num": "7.9",
+   "nivel": 2,
+   "texto": "Lei Federal nº 12.764/2012 e suas alterações (Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista)."
+  },
+  {
+   "num": "7.10",
+   "nivel": 2,
+   "texto": "Lei Federal nº 15.436/2026 (Política Nacional para Estudantes com Altas Habilidades ou Superdotação)."
+  },
+  {
+   "num": "7.11",
+   "nivel": 2,
+   "texto": "Lei Federal nº 14.254/2021 (acompanhamento integral de educandos com dislexia, transtorno do déficit de atenção com hiperatividade ou outro transtorno de aprendizagem)."
+  },
+  {
+   "num": "7.12",
+   "nivel": 2,
+   "texto": "Lei Federal nº 13.185/2015 (Programa de Combate à Intimidação Sistemática)."
+  },
+  {
+   "num": "7.13",
+   "nivel": 2,
+   "texto": "Lei Federal nº 13.709/2018 e suas alterações (Lei Geral de Proteção de Dados Pessoais: arts. 5º, 6º, 7º, 11, 14, 23, 26, 46 e 47, aplicados ao tratamento de informações pessoais dos estudantes)."
+  }
+ ],
+ "equidade": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Educação em direitos humanos"
+  },
+  {
+   "num": "1.1",
+   "nivel": 2,
+   "texto": "Dignidade humana, igualdade de direitos, reconhecimento e valorização das diferenças e das diversidades."
+  },
+  {
+   "num": "1.2",
+   "nivel": 2,
+   "texto": "Educação em direitos humanos como prática transversal à organização e às relações escolares."
+  },
+  {
+   "num": "1.3",
+   "nivel": 2,
+   "texto": "Respeito à diversidade étnico-racial, cultural, religiosa, linguística, geracional, de gênero e de orientação sexual."
+  },
+  {
+   "num": "1.4",
+   "nivel": 2,
+   "texto": "Laicidade do Estado e respeito à liberdade de consciência e de crença."
+  },
+  {
+   "num": "1.5",
+   "nivel": 2,
+   "texto": "Convivência democrática, participação e cultura de paz."
+  },
+  {
+   "num": "1.6",
+   "nivel": 2,
+   "texto": "Responsabilidade dos profissionais da educação na prevenção e no enfrentamento de discriminações e violações de direitos."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Educação para as relações étnico-raciais"
+  },
+  {
+   "num": "2.1",
+   "nivel": 2,
+   "texto": "Educação antirracista e enfrentamento do racismo nas relações e nas práticas institucionais."
+  },
+  {
+   "num": "2.2",
+   "nivel": 2,
+   "texto": "Valorização da história e das culturas africanas, afro-brasileiras e indígenas."
+  },
+  {
+   "num": "2.3",
+   "nivel": 2,
+   "texto": "Reconhecimento das identidades, dos conhecimentos e das formas de organização dos povos indígenas e das comunidades quilombolas."
+  },
+  {
+   "num": "2.4",
+   "nivel": 2,
+   "texto": "Igualdade de oportunidades e enfrentamento das desigualdades étnico-raciais na educação."
+  },
+  {
+   "num": "2.5",
+   "nivel": 2,
+   "texto": "Princípios de acolhimento, acesso e permanência de estudantes indígenas na rede pública de ensino do Distrito Federal."
+  },
+  {
+   "num": "2.6",
+   "nivel": 2,
+   "texto": "Finalidades, diretrizes e objetivos da Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola (PNEERQ)."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Acolhimento e inclusão intercultural"
+  },
+  {
+   "num": "3.1",
+   "nivel": 2,
+   "texto": "Acolhimento de estudantes migrantes, refugiados, apátridas e solicitantes de refúgio."
+  },
+  {
+   "num": "3.2",
+   "nivel": 2,
+   "texto": "Respeito às diferenças culturais e linguísticas e enfrentamento da xenofobia."
+  },
+  {
+   "num": "3.3",
+   "nivel": 2,
+   "texto": "Comunicação com estudantes e famílias e articulação com os serviços de apoio."
+  },
+  {
+   "num": "3.4",
+   "nivel": 2,
+   "texto": "Direito à matrícula e à permanência escolar."
+  },
+  {
+   "num": "3.5",
+   "nivel": 2,
+   "texto": "Política distrital de proteção e direito de matrícula de crianças migrantes, refugiadas, apátridas e solicitantes de refúgio abrangidas pela Lei Distrital nº 7.395/2024."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Equidade de gênero e prevenção de violências"
+  },
+  {
+   "num": "4.1",
+   "nivel": 2,
+   "texto": "Promoção da igualdade e do respeito nas relações escolares."
+  },
+  {
+   "num": "4.2",
+   "nivel": 2,
+   "texto": "Prevenção e enfrentamento do sexismo, do machismo e da LGBTfobia."
+  },
+  {
+   "num": "4.3",
+   "nivel": 2,
+   "texto": "Educação para a prevenção da violência contra as mulheres."
+  },
+  {
+   "num": "4.4",
+   "nivel": 2,
+   "texto": "Inserção transversal de conteúdos relativos à Lei Maria da Penha na educação básica da rede pública de ensino do Distrito Federal."
+  },
+  {
+   "num": "4.5",
+   "nivel": 2,
+   "texto": "Acolhimento de pessoas em situação de discriminação ou violência no contexto escolar. Proteção de crianças e adolescentes vítimas ou testemunhas de violência: respeito à intimidade, dever de comunicação aos órgãos competentes e articulação com a rede de proteção."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Legislação, normas e documentos de referência"
+  },
+  {
+   "num": "5.1",
+   "nivel": 2,
+   "texto": "Constituição Federal de 1988 (art. 5º)."
+  },
+  {
+   "num": "5.2",
+   "nivel": 2,
+   "texto": "Resolução CNE/CP nº 1/2012 (Diretrizes Nacionais para a Educação em Direitos Humanos)."
+  },
+  {
+   "num": "5.3",
+   "nivel": 2,
+   "texto": "Resolução CNE/CP nº 1/2004 (Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana) e respectivo Plano Nacional de Implementação (MEC/SECADI, 2013)."
+  },
+  {
+   "num": "5.4",
+   "nivel": 2,
+   "texto": "Portaria MEC nº 470/2024, com as alterações da Portaria MEC nº 1.082/2024 (Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola)."
+  },
+  {
+   "num": "5.5",
+   "nivel": 2,
+   "texto": "Lei Distrital nº 5.816/2017 (prioridade de matrícula de crianças indígenas e garantia de permanência dos estudantes beneficiados na rede pública de ensino do Distrito Federal)."
+  },
+  {
+   "num": "5.6",
+   "nivel": 2,
+   "texto": "Portaria SEEDF nº 279/2018 (Política de Acolhimento e Atendimento de Estudantes Indígenas na Rede Pública de Ensino do Distrito Federal)."
+  },
+  {
+   "num": "5.7",
+   "nivel": 2,
+   "texto": "Lei Distrital nº 7.540/2024 (diretrizes para instituição da Política Distrital para a População Imigrante no Distrito Federal)."
+  },
+  {
+   "num": "5.8",
+   "nivel": 2,
+   "texto": "Lei Distrital nº 7.395/2024 (Política Distrital de Proteção e Direito de Matrícula de Crianças Migrantes, Refugiadas, Apátridas e Solicitantes de Refúgio)."
+  },
+  {
+   "num": "5.9",
+   "nivel": 2,
+   "texto": "Portaria SEEDF nº 94/2025 (Política de Acolhimento a Migrantes Internacionais Falantes de Outras Línguas na Rede Pública de Ensino do Distrito Federal)."
+  },
+  {
+   "num": "5.10",
+   "nivel": 2,
+   "texto": "Lei Distrital nº 6.367/2019 e Decreto Distrital nº 47.495/2025 (ensino de noções básicas sobre a Lei Maria da Penha como conteúdo transversal do currículo nas escolas públicas do Distrito Federal)."
+  },
+  {
+   "num": "5.11",
+   "nivel": 2,
+   "texto": "Lei Distrital nº 4.374/2009, com a redação dada pela Lei Distrital nº 6.053/2017 (Dia de Combate à LGBTfobia no Distrito Federal)."
+  },
+  {
+   "num": "5.12",
+   "nivel": 2,
+   "texto": "Lei Federal nº 13.431/2017 e suas alterações (proteção de crianças e adolescentes vítimas ou testemunhas de violência)."
+  }
+ ],
+ "fundamentos_legais": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Constituição Federal de 1988 e suas alterações (Título VIII, Capítulo III, Seção I)."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Lei de Diretrizes e Bases da Educação Nacional (Lei Federal nº 9.394/1996 e suas alterações: Títulos I a IV; Título V, Capítulos I, II, III, V e V-A; Títulos VI a VIII)."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990 e suas alterações: Livro I: Título I; Título II, Capítulo I, Capítulo II, e Capítulo IV; Título III, Capítulo I. Livro II: Título II; Título IV; Título V)."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Gestão democrática da educação básica na rede pública de ensino do Distrito Federal (Lei Distrital nº 4.751/2012 e suas alterações: Capítulo I; Capítulo II; Capítulo III; Capítulo IV)."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015 e suas alterações: Livro I, Título II, Capítulo IV)."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Resolução CEDF nº 2/2023 e suas alterações (Títulos I, II, III e VII, relativos à educação e ao sistema de ensino do Distrito Federal, à educação básica, à organização geral das instituições educacionais e aos profissionais da educação)."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Lei Henry Borel: prevenção e enfrentamento da violência doméstica e familiar contra a criança e o adolescente (Lei Federal nº 14.344/2022 e suas alterações)."
+  },
+  {
+   "num": "8",
+   "nivel": 1,
+   "texto": "Plano Nacional de Educação-PNE (Lei Federal nº 15.388/2026: Capítulos I a VI e Anexo I)."
+  },
+  {
+   "num": "9",
+   "nivel": 1,
+   "texto": "Pacto Nacional pela Recomposição das Aprendizagens (Decreto Federal nº 12.391/2025 e suas alterações)."
+  }
+ ],
+ "praticas_pedagogicas": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Educação e sociedade: função social da escola pública e tendências pedagógicas na prática escolar."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Planejamento e organização do trabalho pedagógico: concepções, níveis, planejamento participativo e articulação entre os planos da escola, do ensino e da aula."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Projeto político-pedagógico: construção coletiva, implementação e avaliação. Gestão democrática e participação da comunidade escolar."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Currículo: relações entre o proposto e a prática; articulação entre a Base Nacional Comum Curricular e o currículo escolar; interdisciplinaridade e transversalidade. Currículo em Movimento da Educação Básica — Pressupostos Teóricos: seção 2.3 Pedagogia Histórico-Crítica e Psicologia Histórico-Cultural: base teórico-metodológica; seção 3.1 Princípios epistemológicos."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Didática e processos de ensino e de aprendizagem: objetivos, conteúdos, métodos, estratégias e recursos didáticos. Mediação pedagógica e relação professor-estudante."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Avaliação educacional: funções diagnóstica, formativa e somativa; instrumentos e critérios; recuperação e recomposição das aprendizagens. Relações entre avaliação da aprendizagem, institucional e em larga escala."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Trabalho pedagógico coletivo: coordenação pedagógica, formação continuada e articulação entre professores, orientação educacional e demais profissionais da escola. Compromisso social e ético dos profissionais do Magistério Público."
+  },
+  {
+   "num": "8",
+   "nivel": 1,
+   "texto": "Educação integral, Educação do Campo e Educação de Jovens e Adultos: concepções e especificidades pedagógicas."
+  },
+  {
+   "num": "9",
+   "nivel": 1,
+   "texto": "Educação ambiental e sustentabilidade: abordagem transversal e articulação com a realidade da comunidade escolar."
+  },
+  {
+   "num": "10",
+   "nivel": 1,
+   "texto": "Tecnologias digitais na educação: uso pedagógico, leitura crítica das mídias e utilização ética e responsável de informações e recursos digitais."
+  }
+ ],
+ "portugues_cargo": [
+  {
+   "num": "1",
+   "nivel": 1,
+   "texto": "Fonética e Fonologia"
+  },
+  {
+   "num": "1.1",
+   "nivel": 2,
+   "texto": "Relação entre fonema e letra."
+  },
+  {
+   "num": "1.2",
+   "nivel": 2,
+   "texto": "Encontros vocálicos e consonantais, dígrafos."
+  },
+  {
+   "num": "1.3",
+   "nivel": 2,
+   "texto": "Acentuação gráfica e tônica: regras do Acordo Ortográfico da Língua Portuguesa."
+  },
+  {
+   "num": "1.4",
+   "nivel": 2,
+   "texto": "Separação silábica e translineação."
+  },
+  {
+   "num": "2",
+   "nivel": 1,
+   "texto": "Ortografia e Pontuação"
+  },
+  {
+   "num": "2.1",
+   "nivel": 2,
+   "texto": "Ortografia oficial: regras atualizadas, uso do hífen, grafia de palavras."
+  },
+  {
+   "num": "2.2",
+   "nivel": 2,
+   "texto": "Emprego dos sinais de pontuação: valor sintático e semântico."
+  },
+  {
+   "num": "2.3",
+   "nivel": 2,
+   "texto": "Efeitos de sentido provocados pela pontuação."
+  },
+  {
+   "num": "3",
+   "nivel": 1,
+   "texto": "Morfologia"
+  },
+  {
+   "num": "3.1",
+   "nivel": 2,
+   "texto": "Estrutura e formação de palavras: radicais, afixos, desinências, vogal temática."
+  },
+  {
+   "num": "3.2",
+   "nivel": 2,
+   "texto": "Processos de formação de palavras."
+  },
+  {
+   "num": "3.3",
+   "nivel": 2,
+   "texto": "Classes de palavras: características morfológicas e sintáticas, flexão e emprego."
+  },
+  {
+   "num": "4",
+   "nivel": 1,
+   "texto": "Sintaxe"
+  },
+  {
+   "num": "4.1",
+   "nivel": 2,
+   "texto": "Termos essenciais, integrantes e acessórios da oração."
+  },
+  {
+   "num": "4.2",
+   "nivel": 2,
+   "texto": "Frase, oração e período: distinções e classificações."
+  },
+  {
+   "num": "4.3",
+   "nivel": 2,
+   "texto": "Período simples: análise morfossintática."
+  },
+  {
+   "num": "4.4",
+   "nivel": 2,
+   "texto": "Período composto por coordenação: tipos e relações semânticas."
+  },
+  {
+   "num": "4.5",
+   "nivel": 2,
+   "texto": "Período composto por subordinação: orações subordinadas substantivas, adjetivas e adverbiais."
+  },
+  {
+   "num": "4.6",
+   "nivel": 2,
+   "texto": "Concordância verbal e nominal."
+  },
+  {
+   "num": "4.7",
+   "nivel": 2,
+   "texto": "Regência verbal e nominal."
+  },
+  {
+   "num": "4.8",
+   "nivel": 2,
+   "texto": "Colocação pronominal."
+  },
+  {
+   "num": "5",
+   "nivel": 1,
+   "texto": "Semântica"
+  },
+  {
+   "num": "5.1",
+   "nivel": 2,
+   "texto": "Relações semânticas: sinonímia, antonímia, homonímia, paronímia, polissemia e ambiguidade."
+  },
+  {
+   "num": "5.2",
+   "nivel": 2,
+   "texto": "Conotação e denotação."
+  },
+  {
+   "num": "5.3",
+   "nivel": 2,
+   "texto": "Variação linguística: aspectos históricos, regionais, sociais e situacionais."
+  },
+  {
+   "num": "5.4",
+   "nivel": 2,
+   "texto": "Ambiguidades e implicações no uso da linguagem."
+  },
+  {
+   "num": "6",
+   "nivel": 1,
+   "texto": "Linguagem e Estilística"
+  },
+  {
+   "num": "6.1",
+   "nivel": 2,
+   "texto": "Funções da linguagem."
+  },
+  {
+   "num": "6.2",
+   "nivel": 2,
+   "texto": "Figuras de linguagem."
+  },
+  {
+   "num": "6.3",
+   "nivel": 2,
+   "texto": "Variação e usos da linguagem: registros formal e informal; gírias, jargões, regionalismos e estrangeirismos."
+  },
+  {
+   "num": "6.4",
+   "nivel": 2,
+   "texto": "Noções de estilística: escolha lexical, construção sintática, efeitos de sentido."
+  },
+  {
+   "num": "7",
+   "nivel": 1,
+   "texto": "Leitura, Produção Textual e Análise Discursiva"
+  },
+  {
+   "num": "7.1",
+   "nivel": 2,
+   "texto": "Coesão e coerência textual: referenciação, substituição, elipse, conectores, progressão temática."
+  },
+  {
+   "num": "7.2",
+   "nivel": 2,
+   "texto": "Tipologia textual."
+  },
+  {
+   "num": "7.3",
+   "nivel": 2,
+   "texto": "Gêneros textuais."
+  },
+  {
+   "num": "7.4",
+   "nivel": 2,
+   "texto": "Leitura crítica e interpretação de textos verbais e não verbais."
+  },
+  {
+   "num": "7.5",
+   "nivel": 2,
+   "texto": "Reescrita e reformulação de textos."
+  },
+  {
+   "num": "7.6",
+   "nivel": 2,
+   "texto": "Multiletramentos, semiótica e multimodalidade."
+  },
+  {
+   "num": "7.7",
+   "nivel": 2,
+   "texto": "Leitura e produção de textos em diferentes níveis de formalidade e contextos de uso."
+  },
+  {
+   "num": "8",
+   "nivel": 1,
+   "texto": "Literatura: teoria, história e ensino"
+  },
+  {
+   "num": "8.1",
+   "nivel": 2,
+   "texto": "Conceito de literatura e funções da arte literária: literatura como manifestação estética da linguagem, experiência humana e construção simbólica; função artística, cognitiva, social, cultural, política e formativa da literatura."
+  },
+  {
+   "num": "8.2",
+   "nivel": 2,
+   "texto": "Teoria dos gêneros literários: lírico, narrativo (ou épico) e dramático, suas características estruturais, temáticas e estilísticas."
+  },
+  {
+   "num": "8.3",
+   "nivel": 2,
+   "texto": "Estilos de época e movimentos literários na história da literatura brasileira: literatura de tradição oral e literatura colonial (manifestações indígenas, jesuíticas e barrocas); Arcadismo (Neoclassicismo); Romantismo (três gerações e construção da identidade nacional); Realismo e Naturalismo; Parnasianismo; Simbolismo; Pré-Modernismo; Modernismo (Primeira, Segunda e Terceira Fases); tendências contemporâneas (pós-modernismo, literatura marginal e periférica, literatura afro-brasileira, indígena, regionalismos e outras vozes emergentes)."
+  },
+  {
+   "num": "8.4",
+   "nivel": 2,
+   "texto": "Literatura brasileira: principais autores, obras e temas representativos de cada período histórico e estilo literário."
+  },
+  {
+   "num": "8.5",
+   "nivel": 2,
+   "texto": "Relações entre literatura, cultura e sociedade: literatura como instrumento de construção de identidades, memória coletiva, crítica social e representação das diversidades culturais e étnicas."
+  },
+  {
+   "num": "8.6",
+   "nivel": 2,
+   "texto": "Metodologias e práticas de leitura literária na Educação Básica: mediação da leitura estética e crítica; formação do leitor literário."
+  },
+  {
+   "num": "9",
+   "nivel": 1,
+   "texto": "Ensino da Língua Portuguesa"
+  },
+  {
+   "num": "9.1",
+   "nivel": 2,
+   "texto": "Práticas pedagógicas e organização do trabalho pedagógico no ensino de Língua Portuguesa."
+  },
+  {
+   "num": "9.2",
+   "nivel": 2,
+   "texto": "Planejamento de atividades de leitura e escuta, oralidade, produção de textos e análise linguística/semiótica, articuladas à formação do leitor literário."
+  },
+  {
+   "num": "9.3",
+   "nivel": 2,
+   "texto": "Ensino e aprendizagem da produção textual: planejamento, escrita, revisão e reescrita; gêneros textuais diversos e suas funções sociais; adequação à norma-padrão e à situação comunicativa; coesão, coerência textual e progressão temática."
+  },
+  {
+   "num": "9.4",
+   "nivel": 2,
+   "texto": "Ensino da leitura e da escuta ativa: estratégias de leitura; leitura de textos verbais, não verbais e multimodais; formação de leitores competentes, críticos e autônomos."
+  },
+  {
+   "num": "9.5",
+   "nivel": 2,
+   "texto": "Ensino da gramática em contextos de uso: abordagem reflexiva da gramática integrada à leitura e à produção textual; análise linguística como instrumento para compreensão e aperfeiçoamento da escrita; ensino de aspectos morfossintáticos, semânticos e ortográficos com base em situações reais de comunicação."
+  },
+  {
+   "num": "9.6",
+   "nivel": 2,
+   "texto": "Metodologias e abordagens para o ensino de Língua Portuguesa: ensino por projetos, sequências didáticas e atividades contextualizadas; uso de metodologias ativas, oficinas de leitura e escrita; incorporação de recursos digitais e tecnologias educacionais."
+  },
+  {
+   "num": "9.7",
+   "nivel": 2,
+   "texto": "Avaliação para as aprendizagens em Língua Portuguesa: avaliação diagnóstica, formativa e somativa; diversificação de procedimentos e instrumentos avaliativos."
+  },
+  {
+   "num": "9.8",
+   "nivel": 2,
+   "texto": "Integração do ensino de Língua Portuguesa com os demais componentes da área de Linguagens e suas Tecnologias no Ensino Médio."
+  },
+  {
+   "num": "9.9",
+   "nivel": 2,
+   "texto": "A língua portuguesa como instrumento de comunicação, de acesso ao conhecimento, de exercício da cidadania e de desenvolvimento dos letramentos e multiletramentos."
+  },
+  {
+   "num": "10",
+   "nivel": 1,
+   "texto": "Competências e habilidades da Base Nacional Comum Curricular (BNCC) para Língua Portuguesa no Ensino Fundamental e da área de Linguagens e suas Tecnologias no Ensino Médio relacionadas ao ensino de Língua Portuguesa, incluindo as habilidades específicas desse componente."
+  },
+  {
+   "num": "11",
+   "nivel": 1,
+   "texto": "Objetivos de aprendizagem do Currículo em Movimento do Distrito Federal para o componente curricular de Língua Portuguesa no Ensino Fundamental e no Ensino Médio."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ {"id":"portugues_basico","nome":"Língua Portuguesa (básicos)","curto":"Português","q":14,"cor":"#7c3aed","grad":["#7c3aed","#4c1d95"],"icone":"fa-feather-pointed"},
+ {"id":"df_legislacao","nome":"DF e RIDE, Legislação, Mulheres, Primeiros Socorros e SEI","curto":"DF e Legislação","q":10,"cor":"#0f766e","grad":["#0d9488","#134e4a"],"icone":"fa-building-columns"},
+ {"id":"normas_carreira","nome":"Normas da Carreira e da Educação Básica","curto":"Normas","q":6,"cor":"#a16207","grad":["#ca8a04","#713f12"],"icone":"fa-file-contract"},
+ {"id":"educacao_especial","nome":"Educação Especial na Perspectiva Inclusiva","curto":"Ed. Especial","q":24,"cor":"#0369a1","grad":["#0284c7","#0c4a6e"],"icone":"fa-hand-holding-heart"},
+ {"id":"equidade","nome":"Equidade, Diversidade e Direitos Humanos","curto":"Equidade e DH","q":16,"cor":"#be185d","grad":["#db2777","#831843"],"icone":"fa-scale-balanced"},
+ {"id":"fundamentos_legais","nome":"Fundamentos Legais e Políticas Educacionais","curto":"Fund. Legais","q":10,"cor":"#b45309","grad":["#d97706","#78350f"],"icone":"fa-gavel"},
+ {"id":"praticas_pedagogicas","nome":"Fundamentos e Práticas Pedagógicas","curto":"Pedagogia","q":10,"cor":"#4d7c0f","grad":["#65a30d","#365314"],"icone":"fa-brain"},
+ {"id":"portugues_cargo","nome":"Língua Portuguesa · Conhecimentos do cargo 26","curto":"LP (cargo)","q":30,"cor":"#1d4ed8","grad":["#2563eb","#1e3a8a"],"icone":"fa-briefcase"}
+]
